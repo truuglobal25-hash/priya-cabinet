@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow"><meta name="description" content="Explore the 18-, 24- and 36-inch Original Green cabinets in 3D and download the full-size print artwork from Yusuf Overseas."><meta name="color-scheme" content="light"><title>Original Green cabinet in 3D · Yusuf Overseas</title>
 <meta property="og:title" content="Original Green Cabinet · Yusuf Overseas"><meta property="og:description" content="Rotate the 36-inch cabinet and download the full-size print artwork."><meta property="og:image" content="https://truuglobal25-hash.github.io/priya-cabinet/cabinet.webp?v=b99cd766796d">
-<link rel="stylesheet" href="./green-cabinet/viewer.css"><link rel="stylesheet" href="./green-cabinet/sizes.css?v=0b8d0dc2059c"><link rel="stylesheet" href="./green-cabinet/label-viewer.css"></head>
+<link rel="stylesheet" href="./green-cabinet/viewer.css"><link rel="stylesheet" href="./green-cabinet/sizes.css?v=0b8d0dc2059c"><link rel="stylesheet" href="./green-cabinet/label-viewer.css"><link rel="stylesheet" href="./green-cabinet/phone.css?v=386360f46585"></head>
 <body><header class="cabinet-header">
   <div class="heading-row">
     <div class="cabinet-title"><p class="company">Yusuf Overseas Ltd.</p><h1 class="title">Original Green cabinet</h1></div>
@@ -10,24 +10,46 @@
   </div>
   <div class="size-row">
     <fieldset id="cabinet-size"><legend>Cabinet width</legend>
-      <div class="size-options"><label><input type="radio" name="cabinet-size" value="18"><span>18″</span></label>
+      <div class="size-picker"><span class="phone-width" aria-hidden="true">Width</span><div class="size-options"><label><input type="radio" name="cabinet-size" value="18"><span>18″</span></label>
 <label><input type="radio" name="cabinet-size" value="24"><span>24″</span></label>
-<label><input type="radio" name="cabinet-size" value="36" checked><span>36″</span></label></div>
+<label><input type="radio" name="cabinet-size" value="36" checked><span>36″</span></label></div></div>
     </fieldset>
     <div class="size-specs" aria-live="polite" aria-atomic="true"><span id="cabinet-dimensions">36″ W × 52″ H × 12″ D</span><span id="print-pages">PDF pages 13–18</span></div>
   </div>
-  <nav class="media-downloads" aria-label="Downloads for the selected cabinet width">
+  <details class="cabinet-downloads">
+    <summary class="phone-downloads">Downloads</summary>
+    <nav class="media-downloads" aria-label="Downloads for the selected cabinet width">
+    <a class="all-sizes-pdf" href="./print/?download=1">Print PDF, all sizes <small>439 MB</small></a>
     <a id="download-panels" href="./4k-panels/?size=36&amp;download=1" aria-label="Download 4K panels and the print PDF"><span class="standard-label">Download 4K panels + print PDF</span><span class="compact-label" aria-hidden="true">4K panels + PDF</span></a>
     <a id="download-film" href="./green-cabinet/cabinet-36-1a74a3ce651506451e3fde41a4ad0c41d06745762e546bed7e93612b2a176be0.mp4" download="Yusuf-Overseas-Green-Cabinet-36in-4K.mp4" aria-label="Download 4K video"><span class="standard-label">Download 4K video</span><span class="compact-label" aria-hidden="true">4K rotation</span></a>
     <a id="download-art" href="./green-cabinet/cabinet-36-rear-4k.png?v=019b8074f315" download="Yusuf-Overseas-Green-Cabinet-36in-Rear-4K.png" aria-label="Download 4K rear artwork"><span class="standard-label">Download 4K rear artwork</span><span class="compact-label" aria-hidden="true">4K rear artwork</span></a>
     <a id="aloe-label" href="./packshots/soft-touch-aloe-label.pdf" target="_blank" rel="noopener" style="display:none">Open Aloe label PDF</a>
     <a href="./packshots/soft-touch-gel-scrub-soaps-4k.png?v=a4df8e98f34f" download="Soft-Touch-Gel-Scrub-Soaps-4K.png" aria-label="Download 4K Soft Touch shelf"><span class="standard-label">Download 4K Soft Touch shelf</span><span class="compact-label" aria-hidden="true">4K Soft Touch shelf</span></a>
     <a id="download-wowish" href="./packshots/wowish-face-wash-eye-cream-hair-oils-4k.png?v=ad7803205379" download="Wowish-Face-Wash-Eye-Cream-Hair-Oils-4K.png" aria-label="Download 4K Wowish shelves"><span class="standard-label">Download 4K Wowish shelves</span><span class="compact-label" aria-hidden="true">4K Wowish shelves</span></a>
-  </nav>
+    </nav>
+  </details>
 </header>
+<script>
+(() => {
+  const downloads = document.querySelector('.cabinet-downloads');
+  const phone = matchMedia('(max-width: 620px), (max-width: 980px) and (max-height: 540px) and (pointer: coarse)');
+  const setLayout = () => { downloads.open = !phone.matches; };
+  setLayout();
+  phone.addEventListener('change', setLayout);
+  document.addEventListener('pointerdown', event => {
+    if (phone.matches && downloads.open && !downloads.contains(event.target)) downloads.open = false;
+  });
+  downloads.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && phone.matches && downloads.open) {
+      downloads.open = false;
+      downloads.querySelector('summary').focus();
+    }
+  });
+})();
+</script>
 <main><img id="poster" class="poster" alt="Original Green cabinet with Streax hair colours and the updated Yusuf Overseas product range" decoding="async"><noscript><style>#cabinet-size, .size-specs, #poster, canvas, footer {display:none} main {overflow:auto} .size-row {display:none}</style>
 <nav class="no-js" aria-label="Cabinet panel previews"><h2>Cabinet widths</h2><a href="./green-cabinet/rear-18-bb23995b11e6.webp">18-inch cabinet artwork</a><a href="./green-cabinet/rear-24-4a525656df2b.webp">24-inch cabinet artwork</a><a href="./green-cabinet/rear-36-585e01927712.webp">36-inch cabinet artwork</a></nav></noscript><canvas aria-label="Interactive three-dimensional cabinet. Pinch or scroll over a product to zoom into its label. Drag or use arrow keys to orbit, plus and minus to zoom." tabindex="0"></canvas><a id="fallback-film" href="./green-cabinet/cabinet-36-1a74a3ce651506451e3fde41a4ad0c41d06745762e546bed7e93612b2a176be0.mp4" hidden>Watch the 4K rotation</a><div id="status" role="status"></div></main>
-<footer><div class="controls" aria-label="Cabinet controls"><select id="views" aria-label="Cabinet view"><option value="" hidden>Custom view</option><optgroup label="Cabinet"><option value="overview" selected>Cabinet overview</option><option value="header">Yusuf Overseas header</option><option value="front">Front shelves</option><option value="rear">Rear artwork</option><option value="left">Full left panel</option><option value="right">Full right panel</option></optgroup><optgroup label="Brand close-ups"><option value="rear-streax">Streax cartons · rear</option><option value="streax">Streax side panel</option><option value="rear-powders">Buds &amp; Roots · rear</option><option value="buds">Buds &amp; Roots · side</option><option value="skincare">Wowish washes, eye cream &amp; oils</option><option value="soft">Soft Touch</option><option value="soft-shelf">Soft Touch · gel, scrub &amp; soaps</option><option value="rear-soft">Soft Touch · rear display</option><option value="serum">Wowish face serums · rear</option></optgroup><optgroup label="Individual shelves"><option value="streax-colours">Streax · hair colours</option><option value="streax-serums">Streax · hair serums</option><option value="buds-powders">Buds &amp; Roots · powders</option><option value="buds-teas">Buds &amp; Roots · teas</option><option value="wowish-washes">Wowish · face washes</option><option value="wowish-oils">Wowish · eye cream &amp; hair oils</option><option value="soft-sun">Soft Touch · scrub &amp; sun care</option></optgroup></select><select id="label-picker" aria-label="Zoom a product label" disabled><option value="">Product labels</option></select><button class="single" id="spin" aria-pressed="false">Rotate</button><div class="group"><button class="square" aria-label="Zoom out" id="out">−</button><button class="square" aria-label="Zoom in" id="in">+</button></div></div><p class="hint">Pinch or scroll over a product to read its label · Drag to turn <span aria-hidden="true">·</span> <a id="cabinet-film" href="./green-cabinet/cabinet-36-1a74a3ce651506451e3fde41a4ad0c41d06745762e546bed7e93612b2a176be0.mp4">Watch in 4K</a></p></footer>
+<footer><div class="controls" aria-label="Cabinet controls"><select id="views" aria-label="Cabinet view"><option value="" hidden>Custom view</option><optgroup label="Cabinet"><option value="overview" selected>Cabinet overview</option><option value="header">Yusuf Overseas header</option><option value="front">Front shelves</option><option value="rear">Rear artwork</option><option value="left">Full left panel</option><option value="right">Full right panel</option></optgroup><optgroup label="Brand close-ups"><option value="rear-streax">Streax cartons · rear</option><option value="streax">Streax side panel</option><option value="rear-powders">Buds &amp; Roots · rear</option><option value="buds">Buds &amp; Roots · side</option><option value="skincare">Wowish washes, eye cream &amp; oils</option><option value="soft">Soft Touch</option><option value="soft-shelf">Soft Touch · gel, scrub &amp; soaps</option><option value="rear-soft">Soft Touch · rear display</option><option value="serum">Wowish face serums · rear</option></optgroup><optgroup label="Individual shelves"><option value="streax-colours">Streax · hair colours</option><option value="streax-serums">Streax · hair serums</option><option value="buds-powders">Buds &amp; Roots · powders</option><option value="buds-teas">Buds &amp; Roots · teas</option><option value="wowish-washes">Wowish · face washes</option><option value="wowish-oils">Wowish · eye cream &amp; hair oils</option><option value="soft-sun">Soft Touch · scrub &amp; sun care</option></optgroup></select><select id="label-picker" aria-label="Zoom a product label" disabled><option value="">Product labels</option></select><button class="single" id="spin" aria-pressed="false">Rotate</button><div class="group"><button class="square" aria-label="Zoom out" id="out">−</button><button class="square" aria-label="Zoom in" id="in">+</button></div></div><p class="hint"><span class="desktop-hint">Pinch or scroll over a product to read its label · Drag to turn</span><span class="phone-hint">Pinch to zoom · Drag to turn</span> <span class="hint-separator" aria-hidden="true">·</span> <a id="cabinet-film" href="./green-cabinet/cabinet-36-1a74a3ce651506451e3fde41a4ad0c41d06745762e546bed7e93612b2a176be0.mp4">Watch in 4K</a></p></footer>
 
 <dialog id="label-dialog" aria-labelledby="label-heading" aria-describedby="label-brand">
   <div class="label-top"><div><p id="label-brand"></p><h2 id="label-heading">Product label</h2></div><button type="button" id="label-close" autofocus>Back to cabinet</button></div>
@@ -43,9 +65,9 @@
 <style>body.unavailable main{touch-action:none}body.unavailable #fallback-film{position:static;transform:none;padding:.35rem .75rem;font-size:.8rem}body.unavailable .controls .group{display:flex}body.unavailable .controls .group button{display:block}</style>
 <script src="./green-cabinet/panel-inks.js?v=66d192018271" defer></script>
 <script src="./green-cabinet/scene-ink.js" defer></script>
-<script src="./green-cabinet/static-zoom.js" defer></script>
+<script src="./green-cabinet/static-zoom.js?v=9c4e6c9cb75b" defer></script>
 <script src="./green-cabinet/label-maps.js?v=654e85531f7c" defer></script>
 <script src="./green-cabinet/label-viewer.js?v=91b706981ca2" defer></script>
 <script src="./green-cabinet/sizes.js?v=a836604bb0e7" defer></script>
-<script src="./green-cabinet/viewer.js?v=81809653541b" defer></script>
+<script src="./green-cabinet/viewer.js?v=1125cdd4ff7c" defer></script>
 </body></html>

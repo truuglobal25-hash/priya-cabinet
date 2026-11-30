@@ -1,7 +1,7 @@
 'use strict';
 
 // No-WebGL browsers use the same panel artwork and the same pointer-centered zoom.
-function staticCabinetZoom(main, smaller, larger, enabled, display, redraw) {
+function staticCabinetZoom(main, smaller, larger, enabled, display, redraw, prepareZoom) {
   let scale=1, x=0, y=0;
   const pointers=new Map();
   function apply() {
@@ -17,6 +17,7 @@ function staticCabinetZoom(main, smaller, larger, enabled, display, redraw) {
     if (enabled()) apply();
   }
   function change(f, oldPoint, newPoint=oldPoint) {
+    if (scale===1 && f>1) prepareZoom?.();
     const r=main.getBoundingClientRect(), next=Math.max(1,Math.min(24,scale*f));
     const ox=oldPoint.x-r.left-r.width/2, oy=oldPoint.y-r.top-r.height/2;
     x=newPoint.x-oldPoint.x+ox-(ox-x)*next/scale;
